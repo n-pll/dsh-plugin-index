@@ -57,12 +57,12 @@
       },
       "versions": [
         {
-          "version": "0.4.0-rc.1.1",
-          "publishTimestamp": 1798427766,
+          "version": "0.4.0-rc.1.2",
+          "publishTimestamp": 1798435801,
           "source": {
             "type": "git",
             "url": "https://github.com/n-pll/dsh-jdpatterns",
-            "commit": "aecf62b72826c6bde72883bc534b21b121af9bcc"
+            "commit": "136e180b95de2d081eba58dfcbb86d3aad6e605d"
           },
           "engines": {
             "dsh": ">=0.4.0-rc.1 <0.5.0-0"
