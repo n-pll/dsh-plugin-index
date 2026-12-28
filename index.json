@@ -1,0 +1,128 @@
+{
+  "format": 1,
+  "title": {
+    "en": "n-pll DSH Plugins",
+    "zh": "n-pll 自制插件"
+  },
+  "description": {
+    "en": "Self-made DeepSeek Harness plugins by n-pll",
+    "zh": "n-pll 自制的 DeepSeek Harness 插件"
+  },
+  "plugins": [
+    {
+      "name": "dsh-zentao-hub",
+      "title": {
+        "en": "ZenTao Hub",
+        "zh": "禅道任务面板"
+      },
+      "description": {
+        "en": "ZenTao panel for DSH: read assigned requirements, tasks and bugs, dispatch an agent on a branch, and write the state back.",
+        "zh": "DSH 的禅道面板：读取分配给你的需求、任务与缺陷，派发给 Agent 并回写状态。"
+      },
+      "icon": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgd2lkdGg9IjI0IiBoZWlnaHQ9IjI0IiBmaWxsPSJub25lIj4KICA8Y2lyY2xlIGN4PSIxMiIgY3k9IjEyIiByPSI4LjEiIHN0cm9rZT0iY3VycmVudENvbG9yIiBzdHJva2Utd2lkdGg9IjIuMyIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtZGFzaGFycmF5PSIzOSAxMiIgdHJhbnNmb3JtPSJyb3RhdGUoLTYyIDEyIDEyKSIvPgogIDxwYXRoIGQ9Ik04LjcgMTIuMWwyLjIgMi4yIDQuNC01IiBzdHJva2U9ImN1cnJlbnRDb2xvciIgc3Ryb2tlLXdpZHRoPSIyLjMiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIvPgo8L3N2Zz4K",
+      "author": "n-pll",
+      "homepage": "https://github.com/n-pll/dsh-zentao-hub#readme",
+      "repository": {
+        "url": "https://github.com/n-pll/dsh-zentao-hub"
+      },
+      "versions": [
+        {
+          "version": "0.4.0-rc.1.1",
+          "publishTimestamp": 1798426499,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/n-pll/dsh-zentao-hub",
+            "commit": "5d442bb128aa7d4cba8aa4d0d1d961978d9972e7"
+          },
+          "engines": {
+            "dsh": ">=0.4.0-rc.1 <0.5.0-0"
+          }
+        }
+      ]
+    },
+    {
+      "name": "dsh-jdpatterns",
+      "title": {
+        "en": "Design Patterns Reference",
+        "zh": "设计模式参考库"
+      },
+      "description": {
+        "en": "Local design-pattern reference library tools with a hard pre-execution gate requiring the catalog to be read first.",
+        "zh": "设计模式参考库：本地参考仓库的目录/阅读/更新工具，带 tools/pre-execute 硬闸门强制触发。"
+      },
+      "author": "n-pll",
+      "homepage": "https://github.com/n-pll/dsh-jdpatterns#readme",
+      "repository": {
+        "url": "https://github.com/n-pll/dsh-jdpatterns"
+      },
+      "versions": [
+        {
+          "version": "3.3.0",
+          "publishTimestamp": 1798424693,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/n-pll/dsh-jdpatterns",
+            "commit": "1397a21f24f22af920d5b6cb2311e5193a91bbae"
+          },
+          "engines": {
+            "dsh": ">=0.2.1-rc.2 <0.3.0-0 || >=0.3.0-rc.2 <0.4.0-0 || >=0.4.0-rc.1 <0.5.0-0"
+          }
+        }
+      ]
+    },
+    {
+      "name": "dsh-restart-button",
+      "title": {
+        "en": "DSH Web Restart Button",
+        "zh": "DSH Web 重启按钮"
+      },
+      "description": {
+        "en": "A restart button in DSH settings that restarts the dsh-web service through polkit.",
+        "zh": "DSH Web 重启按钮：设置页一键重启 dsh-web.service（走 polkit 常驻授权）。"
+      },
+      "author": "n-pll",
+      "homepage": "https://github.com/n-pll/dsh-restart-button#readme",
+      "repository": {
+        "url": "https://github.com/n-pll/dsh-restart-button"
+      },
+      "versions": [
+        {
+          "version": "1.1.0",
+          "publishTimestamp": 1791943257,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/n-pll/dsh-restart-button",
+            "commit": "8b3fabc284df3583d7dd03aa95e8a6f2d0eae6ef"
+          }
+        }
+      ]
+    },
+    {
+      "name": "dsh-skill-card-interview",
+      "title": {
+        "en": "Skill Card Interview",
+        "zh": "访谈卡片提问"
+      },
+      "description": {
+        "en": "Makes interview and decision skills ask questions through ask_user_question cards without modifying upstream skill packages.",
+        "zh": "让访谈/决策类 skill 一律用 ask_user_question 卡片提问，不改上游包、不被上游更新覆盖。"
+      },
+      "author": "n-pll",
+      "homepage": "https://github.com/n-pll/dsh-skill-card-interview#readme",
+      "repository": {
+        "url": "https://github.com/n-pll/dsh-skill-card-interview"
+      },
+      "versions": [
+        {
+          "version": "0.1.0",
+          "publishTimestamp": 1791885846,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/n-pll/dsh-skill-card-interview",
+            "commit": "5c09e2342f2a8f348628e4e4a363dc400a3fca06"
+          }
+        }
+      ]
+    }
+  ]
+}
