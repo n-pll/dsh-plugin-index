@@ -57,15 +57,15 @@
       },
       "versions": [
         {
-          "version": "3.3.0",
-          "publishTimestamp": 1798424693,
+          "version": "0.4.0-rc.1.1",
+          "publishTimestamp": 1798427766,
           "source": {
             "type": "git",
             "url": "https://github.com/n-pll/dsh-jdpatterns",
-            "commit": "1397a21f24f22af920d5b6cb2311e5193a91bbae"
+            "commit": "aecf62b72826c6bde72883bc534b21b121af9bcc"
           },
           "engines": {
-            "dsh": ">=0.2.1-rc.2 <0.3.0-0 || >=0.3.0-rc.2 <0.4.0-0 || >=0.4.0-rc.1 <0.5.0-0"
+            "dsh": ">=0.4.0-rc.1 <0.5.0-0"
           }
         }
       ]
@@ -87,12 +87,15 @@
       },
       "versions": [
         {
-          "version": "1.1.0",
-          "publishTimestamp": 1791943257,
+          "version": "0.4.0-rc.1.1",
+          "publishTimestamp": 1798427771,
           "source": {
             "type": "git",
             "url": "https://github.com/n-pll/dsh-restart-button",
-            "commit": "8b3fabc284df3583d7dd03aa95e8a6f2d0eae6ef"
+            "commit": "749f34bde85dd6248ce3f4ef6433150f44df4ed3"
+          },
+          "engines": {
+            "dsh": ">=0.4.0-rc.1 <0.5.0-0"
           }
         }
       ]
@@ -114,12 +117,15 @@
       },
       "versions": [
         {
-          "version": "0.1.0",
-          "publishTimestamp": 1791885846,
+          "version": "0.4.0-rc.1.1",
+          "publishTimestamp": 1798427776,
           "source": {
             "type": "git",
             "url": "https://github.com/n-pll/dsh-skill-card-interview",
-            "commit": "5c09e2342f2a8f348628e4e4a363dc400a3fca06"
+            "commit": "7a5532a0a225d905ee07628e6fd50f00078db88c"
+          },
+          "engines": {
+            "dsh": ">=0.4.0-rc.1 <0.5.0-0"
           }
         }
       ]
