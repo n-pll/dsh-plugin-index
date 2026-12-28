@@ -16,7 +16,7 @@
 | 插件 | 当前版本 | 仓库 |
 | --- | --- | --- |
 | `dsh-zentao-hub` | `0.4.0-rc.1.1` | https://github.com/n-pll/dsh-zentao-hub |
-| `dsh-jdpatterns` | `0.4.0-rc.1.2` | https://github.com/n-pll/dsh-jdpatterns |
+| `dsh-jdpatterns` | `0.4.0-rc.1.3` | https://github.com/n-pll/dsh-jdpatterns |
 | `dsh-restart-button` | `0.4.0-rc.1.1` | https://github.com/n-pll/dsh-restart-button |
 | `dsh-skill-card-interview` | `0.4.0-rc.1.1` | https://github.com/n-pll/dsh-skill-card-interview |
 
